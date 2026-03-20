@@ -1,0 +1,30 @@
+{% extends "shop/base.html" %}
+
+{% block title %} Acasă {% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="content-card">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <h1 class="display-4 fw-bold">Transformăm ideile în obiecte reale</h1>
+                <p class="lead text-muted">Alege din colecția noastră de produse printate 3D sau cere o ofertă pentru un proiect personalizat.</p>
+                <div class="d-flex gap-3 mt-4">
+                    <a href="#" class="btn btn-primary btn-lg px-4">Vezi Produse</a>
+                    <a href="#" class="btn btn-outline-dark btn-lg px-4">Despre noi</a>
+                {% if user.is_authenticated %}
+    Esti logat ca {{ user.last_name }}
+{% else %}
+    Nu esti logat
+{% endif %}
+                </div>
+            </div>
+            <div class="col-lg-5 mt-5 mt-lg-0">
+                <div class="p-5 bg-light rounded-4 text-center border">
+                    <i class="bi bi-box-seam display-1 text-primary"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

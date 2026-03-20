@@ -1,0 +1,10 @@
+/* ===================== */
+/* VARIABLES */
+/* ===================== */
+:root {
+    --accent-purple: #7C3AED;
+    --primary-dark: #0B0F4A;
+    --primary: #1B1F6B;
+}
+
+/* Stilurile specifice paginii de Login au fost mutate in login.html pentru prioritate maxima */

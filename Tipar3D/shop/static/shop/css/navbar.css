@@ -1,0 +1,178 @@
+/* ===================== */
+/* NAVBAR & HEADER CORE */
+/* ===================== */
+header {
+    background: linear-gradient(180deg, #F3F4F6, #ECECF3);
+}
+
+.navbar {
+    background: radial-gradient(circle at 10% 20%, rgba(124, 58, 237, 0.4) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.2) 0%, transparent 40%),
+                linear-gradient(135deg, #0B0F4A, #1B1F6B, #7C3AED);
+    background-color: #0B0F4A;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* SEARCH BAR */
+.search-bar {
+    background: #f3f4f6; /* Griul placut pe care il aveai */
+    border-radius: 50px;
+    padding: 4px 8px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.search-bar .form-control, 
+.search-bar .input-group-text {
+    background: transparent !important;
+    border: none;
+}
+
+.search-bar:focus-within {
+    box-shadow: 0 8px 25px rgba(124, 58, 237, 0.15);
+    transform: translateY(-1px);
+    border-color: var(--accent-purple);
+}
+
+/* USER MENU */
+.user-menu .nav-link {
+    color: #374151 !important;
+    font-weight: 600;
+    font-size: clamp(0.7rem, 0.8vw, 0.85rem);
+    padding: 10px 8px !important;
+    border-radius: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+@media (min-width: 1200px) {
+    .user-menu .nav-link { flex-direction: row; gap: 8px; padding: 12px 15px !important; }
+}
+
+.user-menu .nav-link i { font-size: 1.3rem; color: #1B1F6B; }
+.user-menu .nav-link:hover { background: rgba(124, 58, 237, 0.08); color: #7C3AED !important; }
+
+/* ===================== */
+/* DROPDOWN NAVIGATION */
+/* ===================== */
+.t3d-nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0; padding: 0;
+}
+
+.t3d-nav li { position: relative; }
+
+.t3d-nav-item {
+    display: block;
+    color: white !important;
+    text-decoration: none;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 12px;
+}
+
+.t3d-nav li:has(.t3d-nav-submenu-card) > .t3d-nav-item { border-radius: 12px 12px 0 0; }
+
+.t3d-nav li:hover > .t3d-nav-item {
+    padding-left: 35px; padding-right: 35px;
+    background: white !important;
+    color: #111827 !important;
+}
+
+.t3d-nav-submenu-card {
+    position: absolute;
+    top: 100%; left: 0;
+    background: white;
+    min-width: 280px;
+    padding: 25px;
+    border-radius: 0 18px 18px 18px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+    opacity: 0; visibility: hidden;
+    transform: scaleY(0.95);
+    transform-origin: top;
+    transition: all 0.2s cubic-bezier(0.2, 0, 0.3, 1);
+    z-index: 1000;
+}
+
+.t3d-nav li:hover .t3d-nav-submenu-card { opacity: 1; visibility: visible; transform: scaleY(1); }
+
+.submenu-title {
+    font-size: 0.75rem; text-transform: uppercase;
+    color: #9CA3AF; letter-spacing: 0.1em;
+    font-weight: 800; margin-bottom: 10px;
+}
+
+.submenu-list { list-style: none; padding: 0; }
+.submenu-list li a {
+    color: #374151 !important; padding: 10px 15px;
+    display: block; text-decoration: none !important;
+    border-radius: 10px; transition: all 0.2s ease;
+}
+
+.submenu-list li a:hover {
+    background: #F3F4F6 !important;
+    color: #7C3AED !important;
+    transform: translateX(8px);
+}
+
+/* Submeniu Nivel 2 */
+.submenu-nested {
+    position: absolute; top: 0; left: 100%;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    min-width: 220px; padding: 10px;
+    border-radius: 14px; box-shadow: 20px 10px 50px rgba(0,0,0,0.1);
+    opacity: 0; visibility: hidden;
+    transform: translateX(5px); transition: all 0.25s ease;
+}
+
+.submenu-list li:hover > .submenu-nested { opacity: 1; visibility: visible; transform: translateX(10px); }
+
+/* MOBILE */
+@media (max-width: 991px) {
+    header { 
+        background: radial-gradient(circle at 10% 20%, rgba(124, 58, 237, 0.4) 0%, transparent 40%),
+                    radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.2) 0%, transparent 40%),
+                    linear-gradient(135deg, #0B0F4A, #1B1F6B, #7C3AED) !important;
+        padding-bottom: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    .navbar { background: transparent; box-shadow: none; border: none; display: none !important; }
+    
+    .user-menu .nav-link {
+        color: white !important; 
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 50px; 
+        flex-direction: row !important;
+        padding: 8px 12px !important;
+    }
+    
+    .user-menu .nav-link i { color: white !important; }
+    
+    .container-search {
+        background: #f3f4f6; /* Capsula gri care cuprinde tot */
+        border-radius: 50px;
+        padding: 5px 15px;
+        margin-top: 5px;
+    }
+
+    .search-bar { 
+        background: transparent !important; 
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .bi-list { color: #374151 !important; } /* Iconita burger devine inchisa pe fundalul gri */
+}

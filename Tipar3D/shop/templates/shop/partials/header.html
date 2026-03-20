@@ -1,0 +1,101 @@
+<header>
+<div class="container-fluid container-nav">
+    <div class="row align-items-center gy-2">
+        <div class="col-5 col-lg-2 order-lg-1 order-1">
+            {% include "shop/partials/logo_template.html" %}
+        </div>
+
+        <div class="col-12 col-lg-6 order-lg-2 order-3 d-flex align-items-center gap-3 container-search">
+            <button class="navbar-toggler d-lg-none d-md-flex" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i class="bi bi-list fs-3 text-dark"></i>
+            </button>
+            <div class="input-group search-bar">
+                <span class="input-group-text bg-white border-end-0">🔍</span>
+                <input type="text" class="form-control border-start-0" placeholder="Caută produse...">
+            </div>
+        </div>
+
+        <div class="col-7 col-lg-4 order-lg-3 order-2 d-flex align-items-center justify-content-end justify-content-lg-center">
+            <div class="container-fluid p-0">
+                <div class="row gx-2 gy-2 p-0 align-items-center justify-content-end">
+                    <div class="col-auto user-menu d-lg-block">
+                        <a href="
+                        {% if user.is_authenticated %}
+                        /logout
+                        {% else %}
+                        /login
+                        {% endif %}
+                        " class="nav-link"><i class="bi bi-person"></i> <span>
+                        {% if user.is_authenticated %}
+                        {{ user.last_name}} {{ user.first_name}}
+                        {% else %}
+                        CONTUL MEU
+                        {% endif %}</span></a>
+                    </div>
+                    <div class="col-auto user-menu d-lg-block d-md-none d-none">
+                        <a href="#" class="nav-link"><i class="bi bi-heart"></i> <span>FAVORITE</span></a>
+                    </div>
+                    <div class="col-auto user-menu">
+                        <a href="#" class="nav-link"><i class="bi bi-cart"></i> <span>COS</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+<nav class="navbar d-none d-lg-flex">
+  <div class="container-fluid">
+    <div class="navbar-nav flex-row mx-auto">
+      <ul class="t3d-nav">
+        <li><a class="t3d-nav-item" href="#">Acasa</a></li>
+        <li>
+          <a class="t3d-nav-item" href="#">Produse</a>
+          <div class="t3d-nav-submenu-card">
+            <div class="submenu-section">
+              <span class="submenu-title">Categorii</span>
+              <ul class="submenu-list">
+                <li class="has-nested">
+                  <a href="#">Organizatoare</a>
+                  <ul class="submenu-nested">
+                    <li><a href="#">Birou</a></li>
+                    <li><a href="#">Bucatarie</a></li>
+                    <li><a href="#">Atelier</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">Figurine 3D</a></li>
+                <li><a href="#">Accesorii Smart</a></li>
+                <li><a href="#">Piese Functionale</a></li>
+              </ul>
+            </div>
+            <div class="submenu-section">
+              <span class="submenu-title">Servicii</span>
+              <ul class="submenu-list">
+                <li><a href="#">Printare Custom</a></li>
+                <li><a href="#">Proiectare 3D</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li><a class="t3d-nav-item" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </div>
+     
+</div>
+</header>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Meniu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body">
+    <a class="nav-link"><i class="bi bi-person me-2"></i> CONTUL MEU</a>
+    <a class="nav-link"><i class="bi bi-heart me-2"></i> FAVORITE</a>
+    <a class="nav-link"><i class="bi bi-cart me-2"></i> COS</a>
+  </div>
+
+</div>

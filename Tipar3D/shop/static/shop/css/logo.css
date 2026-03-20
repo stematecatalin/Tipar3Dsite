@@ -1,0 +1,58 @@
+/* Logo Component Styles */
+.logo-circle {
+    width: clamp(120px, 12vw, 200px);
+    height: clamp(120px, 12vw, 200px);
+    aspect-ratio: 1 / 1;
+    
+    /* Tech Grid Background */
+    background-color: #4c57b0;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 15px 15px;
+    background-position: center;
+    
+    color: white;
+    border: 3px solid white;
+    border-radius: 50%;
+    
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.logo-circle::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(124, 58, 237, 0.6) 0%, transparent 70%);
+    opacity: 0.3;
+    transition: all 0.5s ease;
+    z-index: -1;
+}
+
+.logo-circle:hover {
+    transform: scale(1.05);
+    background-size: 20px 20px; /* Grid breathes */
+    border-color: #7C3AED;
+    box-shadow: 0 15px 45px rgba(124, 58, 237, 0.3);
+}
+
+.logo-circle:hover::before {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.logo-text {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.printer svg {
+    width: clamp(60px, 6vw, 110px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+}

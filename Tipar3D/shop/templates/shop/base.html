@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+{% include "shop/partials/head.html" %}
+
+{% block navbar %}
+    {% include "shop/partials/header.html" %}
+{% endblock %}
+
+<body class="d-flex flex-column min-vh-100 {% block body_class %}{% endblock %}">
+
+    <main class="flex-grow-1 py-4 py-lg-5">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    {% include "shop/partials/footer.html" %}
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const Toast = Swal.mixin({
+                toast: true,
+                position: 'top-end',
+                showConfirmButton: false,
+                timer: 4000,
+                timerProgressBar: true,
+                didOpen: (toast) => {
+                    toast.addEventListener('mouseenter', Swal.stopTimer)
+                    toast.addEventListener('mouseleave', Swal.resumeTimer)
+                }
+            });
+
+            {% if messages %}
+                {% for message in messages %}
+                    Toast.fire({
+                        icon: '{{ message.tags }}' === 'error' ? 'error' : 'success',
+                        title: '{{ message|escapejs }}'
+                    });
+                {% endfor %}
+            {% endif %}
+        });
+    </script>
+
+
+</body>
+<script src="{% static 'shop/js/logo.js' %}"></script>
+
+</html>

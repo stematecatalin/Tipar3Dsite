@@ -1,0 +1,55 @@
+/* Footer Styles */
+.t3d-footer {
+    background-color: #0B0F4A;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-position: center;
+    border-top: 1px solid rgba(124, 58, 237, 0.2);
+    position: relative;
+    color: white;
+}
+
+.t3d-footer h5 {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.t3d-footer a {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: color 0.3s ease;
+}
+
+.t3d-footer a:hover {
+    color: var(--accent-purple) !important;
+}
+
+/* Footer Stilizat pe pagina de Login (Alb Curat) */
+.login-bg .t3d-footer {
+    background: white !important;
+    background-image: none !important;
+    border-top: 1px solid #e9ecef;
+    color: #374151 !important;
+    padding-top: 4rem !important;
+}
+
+.login-bg .t3d-footer h5 {
+    color: #111827 !important;
+}
+
+.login-bg .t3d-footer p, 
+.login-bg .t3d-footer li,
+.login-bg .t3d-footer a {
+    color: #4b5563 !important;
+}
+
+.login-bg .t3d-footer a:hover {
+    color: var(--accent-purple) !important;
+}
+
+.login-bg .t3d-footer hr {
+    background-color: #e9ecef !important;
+    opacity: 1;
+}

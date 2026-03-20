@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1004.97 1001.03">
+  <g isolation="isolate">
+    <g id="rama">
+      <path d="M932.78,758.42H72.19c-9.21,0-17.32,6.08-19.91,14.92l-41.43,141.67c-3.88,13.28,6.07,26.57,19.91,26.57h943.46c13.84,0,23.79-13.29,19.91-26.57l-41.43-141.67c-2.59-8.84-10.7-14.92-19.91-14.92Z" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <polygon points="135.68 991.03 79.18 991.03 63.04 942.76 151.83 942.76 135.68 991.03" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <polygon points="869.28 991.03 925.79 991.03 941.93 942.76 853.14 942.76 869.28 991.03" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="89.76" y="75.52" width="65.52" height="681.9" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="855.28" y="75.52" width="65.52" height="681.9" transform="translate(1776.07 832.93) rotate(-180)" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <path d="M502.75-372.76h35.29V458.28h-35.29c-16.68,0-30.23-13.55-30.23-30.23V-342.53c0-16.68,13.55-30.23,30.23-30.23Z" transform="translate(548.04 -462.52) rotate(90)" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="358.76" y="786.07" width="287.46" height="80.52" rx="24.04" ry="24.04" fill="#00a14b" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <circle cx="688.27" cy="850" r="20.85" fill="#ed1c24" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <polyline points="68.32 758.79 122.52 758.79 63.04 936.29 12.87 942.76 55.17 767.3" fill="#231f20" mix-blend-mode="multiply" opacity=".34"/>
+      <polyline points="119.1 750.51 97.76 750.51 87.1 42.76 114.04 10 139.37 10 119.1 75.52 119.1 746.57" fill="#231f20" mix-blend-mode="multiply" opacity=".34"/>
+    </g>
+    <g id="y-axis">
+      <rect x="155.28" y="79.36" width="47.41" height="224.14" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="805.73" y="79.36" width="47.41" height="224.14" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="206.98" y="151.43" width="596.59" height="40" fill="#999" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="205.92" y="198.15" width="596.59" height="40" fill="#999" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+    <g id="extruder">
+      <rect x="450.54" y="295.22" width="109.48" height="39.83" rx="5.22" ry="5.22" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <path d="M570.53,292.12h-130.51c-12.52,0-22.68-10.15-22.68-22.68V126.86c0-12.52,10.15-22.68,22.68-22.68h130.51c12.52,0,22.68,10.15,22.68,22.68v142.57c0,12.52-10.15,22.68-22.68,22.68Z" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <rect x="488.04" y="338.82" width="28.89" height="48" rx="5.11" ry="5.11" fill="#336" stroke="#231f20" stroke-miterlimit="10" stroke-width="20"/>
+      <polygon points="514.26 112.82 443.6 287.48 417.35 276.82 419.92 115.04 514.26 112.82" fill="#231f20" mix-blend-mode="multiply" opacity=".34"/>
+    </g>
+    </g>
+
+    <g id="bed">
+      <rect x="324.99" y="718.11" width="32" height="36.67" fill="#a7a9ac" stroke="#231f20" stroke-miterlimit="10" stroke-width="15"/>
+      <rect x="283.21" y="681.14" width="442" height="33.33" rx="16.2" ry="16.2" fill="#bcbec0" stroke="#231f20" stroke-miterlimit="10" stroke-width="15"/>
+      <rect x="651.43" y="718.11" width="32" height="36.67" transform="translate(1334.85 1472.89) rotate(-180)" fill="#808285" stroke="#231f20" stroke-miterlimit="10" stroke-width="15"/>
+    </g>
+    <g id="vaza">
+      <rect x="426.38" y="656.16" width="152.22" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="408.93" y="633.83" width="187.11" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="395.85" y="611.49" width="213.28" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="395.85" y="589.16" width="213.28" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="398.78" y="566.82" width="207.41" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="408.93" y="544.49" width="187.11" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="426.38" y="522.15" width="152.22" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="441.26" y="499.82" width="122.44" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+      <rect x="434.09" y="477.48" width="136.8" height="21.33" rx="10.67" ry="10.67" fill="#ed2024" stroke="#231f20" stroke-miterlimit="10" stroke-width="10"/>
+    </g>
+  </g>
+</svg>
